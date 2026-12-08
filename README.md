@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Cron-Skills&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Cron-Skills banner" />
 # MuseAi-Cron-Skills
 ![Cron Skills](assets/hero.svg)
 > Dependency-free cron worker that runs Muse AI skills and shell scripts on a schedule, with locks, retries, and logs.
@@ -8,6 +7,13 @@
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
 ---
+
+
+## Diagrams
+
+![Put a skill in a frequency bucket](images/bucket-cadence.png)
+![What happens during a run](images/run-pipeline.png)
+![One file is one scheduled job](images/skill-anatomy.png)
 
 # Muse-cron-skills
 
