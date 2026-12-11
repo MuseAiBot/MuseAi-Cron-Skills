@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Cron-Skills, please cite it as below."
+type: software
+title: MuseAi-Cron-Skills
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Dependency-free cron worker that runs Muse AI skills and shell scripts on a schedule, with locks, retries, and logs."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Cron-Skills"
+url: "https://museaibot.github.io/MuseAi-Cron-Skills/"
+license: MIT
+keywords:
+  - automation
+  - bash
+  - cron
+  - developer-tools
+  - fedpromptly
+  - muse-ai
+  - museai
+  - museaiagent
